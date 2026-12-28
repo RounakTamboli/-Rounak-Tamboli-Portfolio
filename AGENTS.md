@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All portfolio content (profile, skills, projects, internship, certifications, journey) lives in `src/data/portfolio.ts`; pages and the terminal only read from it. Why: the owner edits content himself in one place.
+- Missing information is written as `[bracketed placeholder]` text in that file and rendered through `Text`, which outlines it. Why: nothing may be invented, and gaps must stay visible.
+- The terminal's commands are a pure function in `src/lib/terminal.ts` that only prints data. Why: it must never evaluate visitor input.
