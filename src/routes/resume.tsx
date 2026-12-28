@@ -15,7 +15,8 @@ export const Route = createFileRoute("/resume")({
       { property: "og:title", content: "Resume — Rounak Tamboli" },
       {
         property: "og:description",
-        content: "Printable one-page resume for junior penetration testing and cybersecurity roles.",
+        content:
+          "Printable one-page resume for junior penetration testing and cybersecurity roles.",
       },
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary" },
@@ -72,7 +73,13 @@ function ResumePage() {
         <Heading>Education</Heading>
         <p className="mt-2 font-medium">{p.education}</p>
         <p className="text-ink-muted">
-          <Text>{p.college}</Text> · <Text>{p.graduationYear}</Text>
+          <Text>{p.college}</Text>
+          {p.graduationYear ? (
+            <>
+              {" "}
+              · <Text>{p.graduationYear}</Text>
+            </>
+          ) : null}
         </p>
 
         <Heading>Skills</Heading>

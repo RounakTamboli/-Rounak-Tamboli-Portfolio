@@ -22,7 +22,8 @@ export const portfolio = {
       "Computer Science student building hands-on skills in web application security, one lab at a time.",
     education: "Pursuing Bachelor of Computer Science",
     college: "Ashoka Center for Business and Computer Studies",
-    graduationYear: "[Expected graduation year]",
+    /** Leave "" to hide it. Once your result is out, write e.g. "Expected 2027". */
+    graduationYear: "",
     location: "Nashik, Maharashtra, India",
     targetRoles: ["Junior Penetration Tester", "Ethical Hacker", "Cybersecurity Trainee"],
     preferredLocations: ["Nashik", "Pune", "Mumbai"],

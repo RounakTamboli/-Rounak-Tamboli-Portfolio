@@ -31,7 +31,10 @@ export const Route = createFileRoute("/")({
         content:
           "Rounak Tamboli is a Computer Science student in Nashik seeking junior penetration tester and cybersecurity trainee roles. Skills, practice work, internship and contact.",
       },
-      { property: "og:title", content: "Rounak Tamboli — Ethical Hacking & Web Security Portfolio" },
+      {
+        property: "og:title",
+        content: "Rounak Tamboli — Ethical Hacking & Web Security Portfolio",
+      },
       {
         property: "og:description",
         content:
@@ -164,8 +167,16 @@ function Header() {
 }
 
 function Index() {
-  const { profile: p, about, highlights, skills, projects, internship, certifications, journey } =
-    portfolio;
+  const {
+    profile: p,
+    about,
+    highlights,
+    skills,
+    projects,
+    internship,
+    certifications,
+    journey,
+  } = portfolio;
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -244,7 +255,13 @@ function Index() {
                   <div className="min-w-0">
                     <p className="font-medium">{p.education}</p>
                     <p className="mt-1 text-muted-foreground">
-                      <Text>{p.college}</Text> · <Text>{p.graduationYear}</Text>
+                      <Text>{p.college}</Text>
+                      {p.graduationYear ? (
+                        <>
+                          {" "}
+                          · <Text>{p.graduationYear}</Text>
+                        </>
+                      ) : null}
                     </p>
                   </div>
                 </li>
@@ -259,9 +276,7 @@ function Index() {
                   <MapPin className="mt-0.5 size-5 shrink-0 text-primary" />
                   <div className="min-w-0">
                     <p className="font-medium">Preferred locations</p>
-                    <p className="mt-1 text-muted-foreground">
-                      {p.preferredLocations.join(" · ")}
-                    </p>
+                    <p className="mt-1 text-muted-foreground">{p.preferredLocations.join(" · ")}</p>
                   </div>
                 </li>
               </ul>
@@ -282,7 +297,10 @@ function Index() {
                   <h3 className="font-display text-lg font-semibold">{group.group}</h3>
                   <ul className="mt-4 space-y-3">
                     {group.items.map((item) => (
-                      <li key={item.name} className="flex items-start justify-between gap-3 text-sm">
+                      <li
+                        key={item.name}
+                        className="flex items-start justify-between gap-3 text-sm"
+                      >
                         <span className="min-w-0">{item.name}</span>
                         <Status>{item.status}</Status>
                       </li>
