@@ -17,7 +17,7 @@ export const portfolio = {
     tagline:
       "Computer Science student building hands-on skills in web application security, one lab at a time.",
     education: "Pursuing Bachelor of Computer Science",
-    college: "[Your college / university name]",
+    college: "Ashoka Center for Business and Computer Studies",
     graduationYear: "[Expected graduation year]",
     location: "Nashik, Maharashtra, India",
     targetRoles: ["Junior Penetration Tester", "Ethical Hacker", "Cybersecurity Trainee"],
@@ -92,8 +92,8 @@ export const portfolio = {
       title: "PortSwigger Web Security Academy",
       type: "Hands-on labs",
       summary:
-        "Practising web vulnerability labs with Burp Suite. [List the topics / number of labs you have solved]",
-      tags: ["Burp Suite", "OWASP Top 10"],
+        "Solved 6 labs with Burp Suite. SQL injection (3): SQL injection vulnerability in WHERE clause allowing retrieval of hidden data; SQL injection vulnerability allowing login bypass; SQL injection attack, querying the database type and version on Oracle. CSRF (1): CSRF vulnerability with no defenses. HTTP request smuggling (1): HTTP request smuggling, basic TE.CL vulnerability. Access control (1): Unprotected admin functionality.",
+      tags: ["Burp Suite", "SQL injection", "CSRF", "HTTP request smuggling", "Access control"],
       link: "https://portswigger.net/web-security",
     },
     {
