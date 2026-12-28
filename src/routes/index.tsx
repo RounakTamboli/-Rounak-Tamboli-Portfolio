@@ -311,6 +311,29 @@ function Index() {
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
                     <Text>{project.summary}</Text>
                   </p>
+                  {project.details.length > 0 ? (
+                    <dl className="mt-4 space-y-3 border-t border-border pt-4 text-sm">
+                      {project.details.map((group) => (
+                        <div key={group.topic}>
+                          <dt className="font-mono text-xs uppercase tracking-wider text-primary">
+                            {group.topic} · {group.items.length}
+                          </dt>
+                          <dd className="mt-1.5">
+                            <ul className="space-y-1 text-muted-foreground">
+                              {group.items.map((item) => (
+                                <li key={item} className="flex gap-2 leading-snug">
+                                  <span aria-hidden className="text-teal">
+                                    ›
+                                  </span>
+                                  <span className="min-w-0">{item}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </dd>
+                        </div>
+                      ))}
+                    </dl>
+                  ) : null}
                   <div className="mt-5 flex flex-wrap items-center gap-2">
                     {project.tags.map((tag) => (
                       <span

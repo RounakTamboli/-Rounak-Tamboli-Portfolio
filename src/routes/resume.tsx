@@ -108,6 +108,16 @@ function ResumePage() {
               <span className="text-ink-muted">({project.type})</span>
               <br />
               <Text>{project.summary}</Text>
+              {project.details.length > 0 ? (
+                <>
+                  <br />
+                  <span className="text-ink-muted">
+                    {project.details
+                      .map((group) => `${group.topic} (${group.items.length})`)
+                      .join(", ")}
+                  </span>
+                </>
+              ) : null}
             </li>
           ))}
         </ul>

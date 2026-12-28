@@ -10,6 +10,10 @@
  * ─────────────────────────────────────────────────────────────
  */
 
+/** An optional list shown inside a project card: a topic and the items under it. */
+type ProjectDetail = { topic: string; items: string[] };
+const noDetails: ProjectDetail[] = [];
+
 export const portfolio = {
   profile: {
     name: "Rounak Tamboli",
@@ -17,7 +21,7 @@ export const portfolio = {
     tagline:
       "Computer Science student building hands-on skills in web application security, one lab at a time.",
     education: "Pursuing Bachelor of Computer Science",
-    college: "[Your college / university name]",
+    college: "Ashoka Center for Business and Computer Studies",
     graduationYear: "[Expected graduation year]",
     location: "Nashik, Maharashtra, India",
     targetRoles: ["Junior Penetration Tester", "Ethical Hacker", "Cybersecurity Trainee"],
@@ -79,6 +83,7 @@ export const portfolio = {
         "Identified a vulnerability on a government website and reported it to the responsible party. Technical details are kept confidential.",
       tags: ["Responsible disclosure", "Web security"],
       link: "",
+      details: noDetails,
     },
     {
       title: "OverTheWire: Bandit",
@@ -87,14 +92,51 @@ export const portfolio = {
         "Completed levels 0–10, practising Linux command-line fundamentals such as file handling, permissions and SSH.",
       tags: ["Linux", "Command line"],
       link: "https://overthewire.org/wargames/bandit/",
+      details: noDetails,
     },
     {
       title: "PortSwigger Web Security Academy",
       type: "Hands-on labs",
       summary:
-        "Practising web vulnerability labs with Burp Suite. [List the topics / number of labs you have solved]",
+        "Practising web vulnerability labs with Burp Suite. 12 labs solved so far across five topics.",
       tags: ["Burp Suite", "OWASP Top 10"],
       link: "https://portswigger.net/web-security",
+      /** Labs solved, grouped by topic. Add a new line here each time you solve one. */
+      details: [
+        {
+          topic: "SQL injection",
+          items: [
+            "SQL injection vulnerability in WHERE clause allowing retrieval of hidden data",
+            "SQL injection vulnerability allowing login bypass",
+            "SQL injection attack, querying the database type and version on Oracle",
+          ],
+        },
+        {
+          topic: "CSRF",
+          items: ["CSRF vulnerability with no defenses"],
+        },
+        {
+          topic: "HTTP request smuggling",
+          items: ["HTTP request smuggling, basic TE.CL vulnerability"],
+        },
+        {
+          topic: "Access control vulnerabilities",
+          items: [
+            "Unprotected admin functionality",
+            "Unprotected admin functionality with unpredictable URL",
+            "User role controlled by request parameter",
+            "User ID controlled by request parameter with data leakage in redirect",
+          ],
+        },
+        {
+          topic: "Authentication",
+          items: [
+            "Username enumeration via different responses",
+            "2FA simple bypass",
+            "Password reset broken logic",
+          ],
+        },
+      ] as ProjectDetail[],
     },
     {
       title: "TryHackMe",
@@ -102,6 +144,7 @@ export const portfolio = {
       summary: "Working through beginner security rooms. [Add rooms or paths you have completed]",
       tags: ["Kali Linux", "Nmap"],
       link: "",
+      details: noDetails,
     },
   ],
 
