@@ -133,7 +133,13 @@ function ResumePage() {
         <ul className="mt-2 space-y-1">
           {certifications.map((cert) => (
             <li key={cert.name}>
-              <Text>{cert.name}</Text> — {cert.issuer} · <Text>{cert.date}</Text>
+              <Text>{cert.name}</Text> — {cert.issuer}
+              {cert.date ? (
+                <>
+                  {" "}
+                  · <Text>{cert.date}</Text>
+                </>
+              ) : null}
             </li>
           ))}
         </ul>

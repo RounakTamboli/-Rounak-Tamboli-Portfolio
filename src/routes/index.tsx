@@ -420,7 +420,13 @@ function Index() {
                       <Text>{cert.name}</Text>
                     </h3>
                     <p className="mt-1 text-sm text-muted-foreground">
-                      {cert.issuer} · <Text>{cert.date}</Text>
+                      {cert.issuer}
+                      {cert.date ? (
+                        <>
+                          {" "}
+                          · <Text>{cert.date}</Text>
+                        </>
+                      ) : null}
                     </p>
                     {cert.link ? (
                       <a

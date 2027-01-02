@@ -145,7 +145,7 @@ export const portfolio = {
     {
       title: "TryHackMe",
       type: "Guided learning",
-      summary: "Working through beginner security rooms. [Add rooms or paths you have completed]",
+      summary: "Working through beginner security rooms.",
       tags: ["Kali Linux", "Nmap"],
       link: "",
       details: noDetails,
@@ -156,25 +156,17 @@ export const portfolio = {
     role: "[Your internship title]",
     organisation: "IqraSec Academy × Cyber Secured India",
     duration: "1 month",
-    dates: "[Month Year – Month Year]",
-    points: [
-      "[What you worked on or learned — point 1]",
-      "[What you worked on or learned — point 2]",
-      "[What you worked on or learned — point 3]",
-    ],
+    dates: "September 2026 – October 2026",
+    /** What you worked on or learned, one line each, e.g. ["First point", "Second point"]. */
+    points: [] as string[],
   },
 
+  /** date and link are optional: leave "" to hide them. */
   certifications: [
     {
-      name: "[Cisco certification name 1]",
-      issuer: "Cisco",
-      date: "[Month Year]",
-      link: "",
-    },
-    {
-      name: "[Cisco certification name 2]",
-      issuer: "Cisco",
-      date: "[Month Year]",
+      name: "Introduction to Cybersecurity",
+      issuer: "Cisco Networking Academy",
+      date: "",
       link: "",
     },
   ],
@@ -208,7 +200,8 @@ export const portfolio = {
     },
     {
       title: "What's next",
-      detail: "[Your next goal, e.g. a certification or learning path you are working toward]",
+      detail:
+        "Land a first job to gain more knowledge and experience from seniors and keep my skills up to date.",
       status: "Planned",
     },
   ],
