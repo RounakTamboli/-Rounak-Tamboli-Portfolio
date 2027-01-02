@@ -10,6 +10,9 @@
  * ─────────────────────────────────────────────────────────────
  */
 
+/** Your resume PDF. To replace it, send the new file in the chat. */
+import resumeFile from "@/assets/Rounak_Tamboli_CV.pdf.asset.json";
+
 /** An optional list shown inside a project card: a topic and the items under it. */
 type ProjectDetail = { topic: string; items: string[] };
 const noDetails: ProjectDetail[] = [];
@@ -33,8 +36,8 @@ export const portfolio = {
     /** Optional extra links. Leave "" to hide them. */
     github: "",
     tryHackMe: "",
-    /** Link to your resume PDF. Leave "" to offer only the printable resume page. */
-    resumeFileUrl: "",
+    /** Link to your resume PDF. Write "" to offer only the printable resume page. */
+    resumeFileUrl: resumeFile.url as string,
   },
 
   about: [
